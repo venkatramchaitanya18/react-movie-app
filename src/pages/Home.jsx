@@ -1,6 +1,6 @@
 import MovieCard from "../components/MovieCard";
 import { useState, useEffect } from "react";
-import { searchMovies, getPopularMovies } from "../services/api.js";
+import { searchMovies, getPopularMovies } from "../Services/api.js";
 
 import "../css/Home.css";
 function Home() {
@@ -57,7 +57,7 @@ function Home() {
           Search
         </button>
       </form>
-      {error && <div clasName="error-message">{error}</div>}
+      {error && <div className="error-message">{error}</div>}
       {loading ? (
         <div className="loading">Loading...</div>
       ) : (
